@@ -24,8 +24,7 @@
 
 ## ZMK Studioについて / About ZMK Studio
 
-ZMK Studio対応ファームウェアは左側ユニットへインストールします。  
-Studioで保存したキー変更はキーボード本体に保存されます。
+ZMK Studioで保存したキー変更はキーボード本体に保存されます。
 
 GitHub上の初期キーマップへ戻す場合は、ZMK Studioの **Restore Stock Settings** を使用してください。
 
